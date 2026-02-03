@@ -82,12 +82,6 @@ class Play extends Phaser.Scene {
             this.updateScoreUI()
         })
 
-        // cup/ball collision
-
-        //this.physics.add.collider(this.ball, this.cup, (ball, cup) => {
-        //    ball.destroy()
-        //})
-
         this.physics.add.collider(this.ball, this.cup, (ball, cup) => {
             this.successCount++
             this.updateScoreUI()
@@ -104,8 +98,8 @@ class Play extends Phaser.Scene {
         let uiConfig = {
             fontFamily: 'Arial',
             fontSize: '24px',
-            color: '#ffffff',
-            stroke: '#000000',
+            color: '#dfe20e',
+            stroke: '#1b0de0fb',
             strokeThickness: 2,
             align: 'left'
         }
